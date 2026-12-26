@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- "Asa who?" The two a's in "asa" are the eyes of an owl. scripts/build_icons.mjs makes every icon file from this one. -->
+  <defs>
+    <clipPath id="tile"><rect width="100" height="100" rx="22.5"/></clipPath>
+  </defs>
+  <rect width="100" height="100" rx="22.5" fill="#111"/>
+  <g clip-path="url(#tile)">
+    <g class="ask">
+      <g transform="translate(50 30) rotate(8) scale(1.05)">
+        <path d="M-9 -11Q-9 -20 .5 -20Q10 -20 10 -11Q10 -4 2 -1Q0 0 0 4" fill="none" stroke="#f7bd45" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cy="15" r="4.6" fill="#f7bd45"/>
+      </g>
+    </g>
+    <g class="owl">
+      <g transform="translate(50 79) scale(1.06)">
+        <g transform="translate(21) rotate(13) scale(.74) translate(-49 -51)" fill="none" stroke="#fafafa">
+          <circle cx="46.5" cy="51" r="19.5" stroke-width="13"/>
+          <path d="M72 31V71.5" stroke-width="12" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(-21) scale(-1 1) rotate(13) scale(.74) translate(-49 -51)" fill="none" stroke="#fafafa">
+          <circle cx="46.5" cy="51" r="19.5" stroke-width="13"/>
+          <path d="M72 31V71.5" stroke-width="12" stroke-linecap="round"/>
+        </g>
+        <path d="M-9.5 11Q0 5 9.5 11L3 26Q0 30 -3 26Z" fill="#111" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
+        <path d="M-9.5 11Q0 5 9.5 11L3 26Q0 30 -3 26Z" fill="#f7bd45"/>
+      </g>
+    </g>
+  </g>
+</svg>
